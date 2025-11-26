@@ -1,0 +1,14 @@
+h1{
+   color: aliceblue;
+}
+h3{
+   color: aliceblue;
+}
+.Button-Home{
+    cursor: pointer;
+    padding: 20px 100px;
+    background-color: blue;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 30px;
+}

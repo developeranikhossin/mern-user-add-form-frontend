@@ -1,0 +1,26 @@
+.updateClass a{
+    text-decoration: none !important;
+    padding: 15px 30px;
+    background-color: #ddd;
+    color: #000000;
+    border-radius: 30px;
+}
+
+.upForm input {
+    display: flex;
+    margin-top: 10px;
+    border-radius: 5px;
+    margin-left: 12px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    width: 500px;
+    padding-left: 10px;
+}
+.upForm input[type="submit"] {
+    cursor: pointer;
+    background: purple;
+    width: 98%;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
